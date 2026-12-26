@@ -10,7 +10,7 @@
 <main>
     <h1>Syl Privacy Policy</h1>
 
-    <p>Last updated: November 5, 2026</p>
+    <p>Last updated: December 25, 2026</p>
 
     <p>
         Syl stores your financial data on your devices and automatically syncs it with
@@ -103,6 +103,22 @@
         location you choose. Exported files contain readable expense data and are not
         encrypted by Syl. Files saved or shared outside Syl, including original import
         files, must be deleted separately. Deleting data in Syl cannot recall those copies.
+    </p>
+
+    <h2>Split links</h2>
+
+    <p>
+        When you split an expense, Syl creates a link that contains the expense's name,
+        date, currency, and total, along with the name and share of each person you split
+        it with. The details are stored in the link itself. They are not encrypted, so
+        anyone who has the link can read them.
+    </p>
+
+    <p>
+        You choose who to send the link to. They receive these details, and so does the
+        messaging app or service you use to send it. Opening the link in a browser shows
+        the details on Syl's website, but they stay in the browser and are not sent to the
+        developer or the website's server. Syl cannot recall a link after you share it.
     </p>
 
     <h2>Permissions</h2>
