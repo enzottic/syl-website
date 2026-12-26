@@ -28,17 +28,19 @@
 <svelte:head>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonicalUrl} />
     <link rel="stylesheet" href="https://use.typekit.net/sdo3luh.css">
     {#if noindex}
         <meta name="robots" content="noindex, nofollow" />
+    {:else}
+        <!-- Sharing from a browser can use these URLs, which leave out the details in a split link. -->
+        <link rel="canonical" href={canonicalUrl} />
+        <meta property="og:url" content={canonicalUrl} />
     {/if}
 
     <!-- Open Graph -->
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content={SITE_NAME} />
     {#if ogImage}
         <meta property="og:image" content={ogImage} />

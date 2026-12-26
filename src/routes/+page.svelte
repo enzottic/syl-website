@@ -3,10 +3,7 @@
     import sageHero from '$lib/images/sage_hero.png';
     import Seo from '$lib/components/Seo.svelte';
     import FeatureReceipt from '$lib/components/FeatureReceipt.svelte';
-    import appStoreBadge from '$lib/images/app-store-badge.svg';
-
-    const APP_STORE_URL = 'https://apps.apple.com/us/app/syl-personal-expense-tracker/id6777494304';
-
+    import AppStoreBadge from '$lib/components/AppStoreBadge.svelte';
 </script>
 
 <Seo
@@ -20,9 +17,7 @@
         <div class="hero-text">
             <h1 class="title hero-title">A free expense tracking and budgeting app</h1>
             <p>Available now for iOS and iPadOS</p>
-            <a class="app-store-badge" href={APP_STORE_URL}>
-                <img src={appStoreBadge} alt="Download on the App Store" />
-            </a>
+            <AppStoreBadge />
         </div>
 
         <div class="hero-image">
@@ -85,17 +80,6 @@ main {
 
 .title {
     font-size: 3rem;
-}
-
-.app-store-badge {
-    display: inline-block;
-    margin-top: 0.5rem;
-}
-
-.app-store-badge img {
-    display: block;
-    height: 54px;
-    width: auto;
 }
 
 .hero-title {
