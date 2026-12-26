@@ -1,0 +1,13 @@
+{
+	"applinks": {
+		"details": [
+			{
+				"appIDs": [
+					"2XM9FQAP3J.me.enzottic.FinanceTracker",
+					"2XM9FQAP3J.me.enzottic.FinanceTracker-debug"
+				],
+				"components": [{ "/": "/split" }]
+			}
+		]
+	}
+}
