@@ -1,0 +1,6 @@
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+# no-transform stops Cloudflare from adding its analytics script, which could read the split in the URL.
+/split
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
