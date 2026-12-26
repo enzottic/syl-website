@@ -58,8 +58,10 @@ export function formatDay(day: string): string {
 }
 
 function decodePayload(payload: string) {
-    check(/^[\w-]+$/.test(payload));
-    const binary = atob(payload.replaceAll('-', '+').replaceAll('_', '/'));
+    check(/^[\w.-]+$/.test(payload));
+    // Syl adds periods because Messages cuts off links with long runs of letters and numbers.
+    const base64 = payload.replaceAll('.', '').replaceAll('-', '+').replaceAll('_', '/');
+    const binary = atob(base64);
     const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
     return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
 }
